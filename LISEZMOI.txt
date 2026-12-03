@@ -4,3 +4,10 @@ Mettre index.html et le dossier images/ a la racine du depot GitHub.
 Activer GitHub Pages (Settings > Pages > Deploy from a branch > main / root).
 Le cours sera accessible a l'adresse https://VOTRE-COMPTE.github.io/NOM-DU-DEPOT/
 Pour changer une image, remplacer le fichier dans images/ en gardant le meme nom.
+
+--- Mise a jour : mini-jeux + album ---
+Captures reelles d'ONLYOFFICE : deposer des PNG dans images/captures/ avec ces noms exacts
+(une capture absente n'affiche rien, aucune erreur) :
+fenetre_complete, ruban_accueil, parametres_paragraphe, galerie_styles, volet_navigation,
+onglet_insertion, numero_de_page, table_des_matieres, actualiser_sommaire, insertion_tableau,
+correcteur_orthographe
