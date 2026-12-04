@@ -13,3 +13,4 @@ Captures illustrees dans les pas-a-pas : images/captures/ (PNG). Une capture abs
 Manquantes (a ajouter si possible) : parametres_paragraphe, insertion_tableau
 
 Captures optionnelles supplementaires : insertion_image (menu Insertion > Image).
+Images d'exercice (mission Insertion d'image) : images/exercices/ (a telecharger par les eleves depuis le site). Captures optionnelles : insertion_image, parametres_image (panneau droit, style d'habillage).
