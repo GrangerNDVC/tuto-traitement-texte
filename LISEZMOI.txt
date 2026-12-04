@@ -11,3 +11,5 @@ Pour changer une image, remplacer le fichier dans images/ en gardant le meme nom
 Le simulateur utilise des captures reelles d'ONLYOFFICE 8.1 : images/onlyoffice/ (ne pas renommer).
 Captures illustrees dans les pas-a-pas : images/captures/ (PNG). Une capture absente est simplement ignoree.
 Manquantes (a ajouter si possible) : parametres_paragraphe, insertion_tableau
+
+Captures optionnelles supplementaires : insertion_image (menu Insertion > Image).
